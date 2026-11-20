@@ -127,3 +127,32 @@ a:focus-visible {
 .paper-body p + h2 {
   margin-block-start: var(--space-3);
 }
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.portrait {
+  display: block;
+  inline-size: clamp(6rem, 24vw, 11rem);
+  block-size: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+@media (max-width: 32rem) {
+  .intro {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: var(--space-2);
+    text-align: center;
+  }
+
+  .portrait {
+    grid-row: 1;
+  }
+}
