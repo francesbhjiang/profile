@@ -176,6 +176,10 @@ a:focus-visible {
   padding: 16px;
 }
 
+.section-header p {
+  margin: 1em 0;
+}
+
 .section-header h2 {
   font-size: 22px;
   font-weight: 400;
