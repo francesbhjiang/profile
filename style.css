@@ -269,3 +269,11 @@ a:focus-visible {
     font-size: 28px;
   }
 }
+
+.site-footer {
+  margin-top: 18px;
+  padding-inline: 16px;
+  color: #555;
+  font-size: .8125rem;
+  text-align: right;
+}
