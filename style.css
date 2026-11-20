@@ -1,10 +1,10 @@
 :root {
   color-scheme: light;
-  --surface: #fbfaf7;
-  --ink: #182728;
-  --muted: #4c5c5a;
-  --accent: #075e56;
-  --rule: #d5dfd9;
+  --surface: #ffffff;
+  --ink: #202124;
+  --muted: #50565c;
+  --accent: #1465ae;
+  --rule: #e2e5e9;
   --space-1: .5rem;
   --space-2: 1rem;
   --space-3: 1.5rem;
@@ -12,7 +12,7 @@
   --space-5: 4rem;
   background: var(--surface);
   color: var(--ink);
-  font: 16px/1.65 system-ui, sans-serif;
+  font: 15px/1.5 system-ui, sans-serif;
 }
 
 body {
@@ -20,9 +20,9 @@ body {
 }
 
 main {
-  max-inline-size: 46rem;
+  max-inline-size: 48rem;
   margin-inline: auto;
-  padding: clamp(var(--space-4), 9vw, 7rem) clamp(var(--space-2), 5vw, var(--space-4)) var(--space-5);
+  padding: clamp(var(--space-3), 5vw, var(--space-5)) clamp(var(--space-2), 5vw, var(--space-4)) var(--space-5);
 }
 
 h1, h2, h3, p {
@@ -34,8 +34,8 @@ h1, h2, h3 {
 }
 
 h1 {
-  font: 400 clamp(2.75rem, 8vw, 4.75rem)/1.05 Georgia, serif;
-  letter-spacing: -.045em;
+  font: 400 clamp(1.875rem, 5vw, 2.125rem)/1.2 system-ui, sans-serif;
+  letter-spacing: -.02em;
 }
 
 p {
@@ -43,17 +43,21 @@ p {
 }
 
 h2 {
-  font-size: 1.125rem;
+  font-size: 1.25rem;
+}
+
+.intro h1 {
+  text-align: center;
 }
 
 .intro {
-  margin-block-end: var(--space-5);
+  margin-block-end: var(--space-4);
 }
 
 .intro p {
   margin-block-start: var(--space-2);
   color: var(--muted);
-  font-size: 1.125rem;
+  font-size: 1rem;
 }
 
 .publication, .paper-body {
@@ -63,8 +67,8 @@ h2 {
 }
 
 .publication h3 {
-  max-inline-size: 52ch;
-  font-size: clamp(1.125rem, 3vw, 1.375rem);
+  max-inline-size: 70ch;
+  font-size: 1rem;
   margin-block-end: var(--space-1);
 }
 
@@ -108,7 +112,7 @@ a:focus-visible {
 .paper-title {
   max-inline-size: 32ch;
   margin-block-end: var(--space-3);
-  font-size: clamp(2rem, 6vw, 3.25rem);
+  font-size: clamp(1.75rem, 5vw, 2.125rem);
   line-height: 1.1;
 }
 
