@@ -46,30 +46,10 @@ h2 {
   font-size: 1.25rem;
 }
 
-.intro h1 {
-  text-align: center;
-}
-
-.intro {
-  margin-block-end: var(--space-4);
-}
-
-.intro p {
-  margin-block-start: var(--space-2);
-  color: var(--muted);
-  font-size: 1rem;
-}
-
-.publication, .paper-body {
+.paper-body {
   border-block-start: 1px solid var(--rule);
   margin-block-start: var(--space-2);
   padding-block-start: var(--space-3);
-}
-
-.publication h3 {
-  max-inline-size: 70ch;
-  font-size: 1rem;
-  margin-block-end: var(--space-1);
 }
 
 .meta {
@@ -128,31 +108,125 @@ a:focus-visible {
   margin-block-start: var(--space-3);
 }
 
-.intro {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: var(--space-4);
+.home {
+  font: 14px Lato, Helvetica, Arial, sans-serif;
+  color: #000;
 }
 
-.portrait {
+.home a {
+  color: #1772d0;
+  text-decoration: none;
+}
+
+.home a:hover,
+.home a:focus {
+  color: #f09228;
+}
+
+.home .page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 816px;
+  padding: 8px;
+}
+
+.bio {
+  display: flex;
+  align-items: center;
+}
+
+.bio-text,
+.bio-photo {
+  box-sizing: border-box;
+  padding: 2.5%;
+}
+
+.bio-text {
+  width: 63%;
+}
+
+.bio-photo {
+  width: 37%;
+}
+
+.bio-photo img {
   display: block;
-  inline-size: clamp(6rem, 24vw, 11rem);
-  block-size: auto;
-  aspect-ratio: 1;
-  object-fit: cover;
+  width: 100%;
+  height: auto;
   border-radius: 50%;
 }
 
-@media (max-width: 32rem) {
-  .intro {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    gap: var(--space-2);
-    text-align: center;
+.name {
+  padding-top: 20px;
+  font: 400 32px Lato, Helvetica, Arial, sans-serif;
+  letter-spacing: normal;
+  text-align: center;
+}
+
+.bio-text p {
+  margin: 1em 0;
+}
+
+.section-header {
+  padding: 16px;
+}
+
+.section-header h2 {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.paper-info {
+  padding: 8px 16px;
+}
+
+.paper-info h3,
+.paper-info .meta,
+.paper-info .links {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.paper-info .meta {
+  color: inherit;
+}
+
+.paper-info .links {
+  display: block;
+  margin: 0;
+  color: #555;
+}
+
+.paper-info .summary {
+  margin-top: 14px;
+}
+
+@media (max-width: 640px) {
+  .home .page {
+    padding: 0;
   }
 
-  .portrait {
-    grid-row: 1;
+  .bio {
+    flex-direction: column-reverse;
+  }
+
+  .bio-text {
+    width: 100%;
+    padding: 8px 16px;
+  }
+
+  .bio-photo {
+    width: 100%;
+    padding: 20px 16px 0;
+  }
+
+  .bio-photo img {
+    width: 148px;
+    margin-inline: auto;
+  }
+
+  .name {
+    padding-top: 8px;
+    font-size: 28px;
   }
 }
