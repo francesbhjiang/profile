@@ -167,6 +167,11 @@ a:focus-visible {
   margin: 1em 0;
 }
 
+.bio-links {
+  text-align: center;
+  margin: 1em 0;
+}
+
 .section-header {
   padding: 16px;
 }
