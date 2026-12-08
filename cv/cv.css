@@ -1,0 +1,365 @@
+/* Minimalist Academic CV layout adapted from Jon Barron's CV */
+
+.cv-page {
+  font: 14px/1.55 Lato, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", Helvetica, Arial, sans-serif;
+  color: #000000;
+  background: #ffffff;
+}
+
+.cv-main {
+  max-inline-size: 50rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem) clamp(1rem, 4vw, 2.25rem) 4rem;
+}
+
+/* Top toolbar (screen only) */
+.cv-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  margin-block-end: 2.25rem;
+  padding-block-end: 0.75rem;
+  border-block-end: 1px solid #e2e5e9;
+}
+
+.cv-back {
+  margin-block-end: 0;
+  color: #1772d0;
+  text-decoration: none;
+}
+
+.cv-back:hover {
+  color: #f09228;
+}
+
+.cv-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.lang-switch {
+  display: inline-flex;
+  padding: 2px;
+  border: 1px solid #d5d9df;
+  border-radius: 5px;
+  background: #f6f8fa;
+}
+
+.lang-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #50565c;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.lang-btn:hover {
+  color: #000000;
+}
+
+.lang-btn.is-active {
+  background: #ffffff;
+  color: #000000;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.cv-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.32rem 0.75rem;
+  border: 1px solid #222222;
+  border-radius: 5px;
+  background: #222222;
+  color: #ffffff;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cv-download-btn:hover,
+.cv-download-btn:focus-visible {
+  background: #000000;
+  border-color: #000000;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.cv-download-icon {
+  flex-shrink: 0;
+}
+
+/* CV Document — Jon Barron style */
+.cv-doc p {
+  max-inline-size: none;
+}
+
+.cv-doc a {
+  color: #000000;
+  text-decoration: none;
+}
+
+.cv-doc a:hover {
+  color: #1772d0;
+  text-decoration: underline;
+}
+
+/* 2-column header: large regular-weight name left, key-value metadata right */
+.jb-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem 2rem;
+  margin-block-end: 2rem;
+}
+
+.jb-name-col {
+  text-align: center;
+}
+
+.jb-name {
+  font: 400 clamp(1.75rem, 4vw, 2.25rem)/1.15 Lato, "PingFang SC", "Microsoft YaHei", sans-serif;
+  letter-spacing: -0.01em;
+  color: #000000;
+}
+
+.jb-name-sub {
+  margin-block-start: 0.25rem;
+  font-size: 0.9375rem;
+  color: #444444;
+}
+
+.jb-meta-col {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.jb-meta-col p {
+  margin: 0;
+}
+
+/* Section headings: indented Title Case above a thin full-width hairline */
+.jb-section {
+  margin-block-start: 1.5rem;
+}
+
+.jb-section h2 {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #000000;
+  padding-inline-start: 1.1rem;
+  padding-block-end: 0.2rem;
+  border-block-end: 0.75px solid #222222;
+  margin-block-end: 0.55rem;
+}
+
+/* Entries: bold org flush-left, indented role + right-aligned date, zero bullets */
+.jb-group {
+  margin-block-end: 0.75rem;
+  break-inside: avoid;
+}
+
+.jb-group:last-child {
+  margin-block-end: 0;
+}
+
+.jb-org {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.jb-org-with-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.jb-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.jb-logo {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.72;
+  transition: filter 0.2s ease, opacity 0.2s ease;
+}
+
+.jb-group:hover .jb-logo {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+.jb-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  padding-inline-start: calc(24px + 0.45rem);
+  font-size: 0.9375rem;
+  line-height: 1.48;
+}
+
+.jb-row-flush {
+  padding-inline-start: 0;
+}
+
+.jb-role {
+  flex: 1 1 auto;
+}
+
+.jb-date {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.jb-note {
+  padding-inline-start: 1.1rem;
+  margin-block-start: 0.1rem;
+  font-size: 0.875rem;
+  line-height: 1.48;
+  color: #333333;
+}
+
+.jb-line {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.jb-pub-row {
+  break-inside: avoid;
+}
+
+.cv-footer {
+  margin-block-start: 2.5rem;
+  font-size: 0.8125rem;
+  color: #6e7781;
+  text-align: right;
+}
+
+@media (max-width: 640px) {
+  .jb-header {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .jb-name-col {
+    text-align: left;
+  }
+
+  .jb-row {
+    flex-direction: column;
+    gap: 0.05rem;
+  }
+
+  .jb-date {
+    text-align: left;
+    color: #444444;
+    font-size: 0.85rem;
+  }
+}
+
+/* Print / PDF export — tuned to mirror JonBarron-CV.pdf on A4 */
+@page {
+  size: A4;
+  margin: 22mm 18mm;
+}
+
+@media print {
+  .cv-page {
+    font-size: 10.5pt;
+    line-height: 1.55;
+  }
+
+  .cv-main {
+    max-inline-size: none;
+    padding: 0;
+  }
+
+  .cv-toolbar,
+  .jb-logo-wrap,
+  .cv-footer {
+    display: none !important;
+  }
+
+  .jb-header {
+    margin-block-end: 24pt;
+  }
+
+  .jb-name {
+    font-size: 24pt;
+  }
+
+  .jb-name-sub {
+    font-size: 9.5pt;
+  }
+
+  .jb-meta-col {
+    font-size: 9.5pt;
+    line-height: 1.48;
+  }
+
+  .jb-section {
+    margin-block-start: 20pt;
+  }
+
+  .jb-section h2 {
+    font-size: 10.5pt;
+    padding-inline-start: 12pt;
+    padding-block-end: 2.5pt;
+    margin-block-end: 8pt;
+    border-block-end: 0.6pt solid #000000;
+  }
+
+  .jb-group {
+    margin-block-end: 10pt;
+  }
+
+  .jb-org,
+  .jb-row,
+  .jb-line {
+    font-size: 9.7pt;
+    line-height: 1.5;
+  }
+
+  .jb-row,
+  .jb-note {
+    padding-inline-start: 12pt;
+  }
+
+  .jb-row-flush {
+    padding-inline-start: 0;
+  }
+
+  .jb-note {
+    font-size: 9pt;
+    line-height: 1.4;
+    color: #2b2b2b;
+  }
+
+  .cv-doc a {
+    color: #000000;
+    text-decoration: none;
+  }
+}
