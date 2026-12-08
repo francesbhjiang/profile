@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Multi-modal transportation route optimization for hazardous materials considering emergency response capability (JESTCH 2026).">
+  <title>Multi-modal Hazmat Routing with Emergency Response Capability | Frances Jiang</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&amp;display=swap">
+</head>
+<body class="project-page">
+  <main class="project-main">
+    <nav class="project-nav" aria-label="Breadcrumb">
+      <a class="back project-back" href="../">← Back to research</a>
+    </nav>
+
+    <header class="project-header">
+      <h1 class="project-title">Multi-modal transportation route optimization for hazardous materials considering emergency response capability</h1>
+      <p class="project-authors">
+        <a href="../"><strong>Baihui Jiang</strong></a><sup>1</sup>,
+        <a href="https://orcid.org/0000-0002-6808-7179">Cunjie Dai</a><sup>2,*</sup>,
+        <a href="https://orcid.org/0000-0001-9547-6324">Haijun Li</a><sup>2</sup>,
+        <a href="https://orcid.org/0009-0005-5881-6613">Yan Huang</a><sup>2</sup>
+      </p>
+      <p class="project-affiliations">
+        <sup>1</sup> School of Traffic and Transportation, Lanzhou Jiaotong University &nbsp;·&nbsp;
+        <sup>2</sup> Railway Key Laboratory of Plateau Railway Transportation Intelligent Management and Control, Lanzhou Jiaotong University
+      </p>
+      <p class="project-venue">
+        <cite>Engineering Science and Technology, an International Journal</cite>, Vol. 84 (2026), 102533
+      </p>
+      <div class="project-pills">
+        <a class="project-pill project-pill-primary" href="https://doi.org/10.1016/j.jestch.2026.102533" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+            <path fill="currentColor" d="M3.75 1.5a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25V6H9.75A1.75 1.75 0 0 1 8 4.25V1.5H3.75Zm5.75.56v2.19c0 .138.112.25.25.25h2.19L9.5 2.06ZM2 1.75C2 .784 2.784 0 3.75 0h5.086c.464 0 .909.184 1.237.513l3.414 3.414c.329.328.513.773.513 1.237v9.086A1.75 1.75 0 0 1 12.25 16h-8.5A1.75 1.75 0 0 1 2 14.25V1.75Z"/>
+          </svg>
+          Journal Article (DOI)
+        </a>
+        <a class="project-pill" href="#bibtex">
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+            <path fill="currentColor" d="M1.75 2.5a.75.75 0 0 0 0 1.5h12.5a.75.75 0 0 0 0-1.5H1.75Zm0 5a.75.75 0 0 0 0 1.5h12.5a.75.75 0 0 0 0-1.5H1.75Zm0 5a.75.75 0 0 0 0 1.5h8.5a.75.75 0 0 0 0-1.5h-8.5Z"/>
+          </svg>
+          BibTeX
+        </a>
+      </div>
+    </header>
+
+    <figure class="project-teaser">
+      <img src="images/teaser.jpg" alt="Comparison of a hazardous-materials route close to emergency response facilities (lower risk, modest cost) versus a route far from emergency response facilities (higher risk, lower cost)." fetchpriority="high">
+      <figcaption>
+        Spatial heterogeneity in emergency response accessibility alters the cost–risk trade-off of multimodal hazardous-materials shipments: routing closer to rescue facilities (left) substantially reduces accident risk with a modest cost increase compared with response-blind routing (right).
+      </figcaption>
+    </figure>
+
+    <section class="project-section" aria-labelledby="abstract">
+      <h2 id="abstract">Abstract</h2>
+      <p>
+        As a critical strategy for enhancing the safety and efficiency of hazardous materials (hazmat) logistics, the adoption of multi-modal transportation remains constrained by conventional modeling approaches that fail to account for spatial heterogeneity in regional emergency response capacity. To address this gap, this study proposes an integrated risk-cost optimization framework that incorporates emergency response accessibility into a Conditional Value-at-Risk (CVaR) model under fuzzy temporal uncertainty. A depth-first search, Dirichlet initialization, and grid-sparsity-enhanced NSGA-II (DGS-NSGA-II) algorithm is developed to solve the multi-objective optimization problem. Compared with the model assuming fixed consequences, the proposed model achieves a 32.74% reduction in transportation risk in terms of CVaR, and an 8.53% reduction in transportation cost under the safety-oriented scenario. By integrating route optimization with emergency response preparedness, this research provides a decision-support approach for balancing economic efficiency, risk equity, and disaster resilience.
+      </p>
+    </section>
+
+    <section class="project-section" aria-labelledby="method">
+      <h2 id="method">Method Overview</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>Response-Aware Risk &amp; Equity</h3>
+          <p>
+            Emergency response accessibility is quantified by response times at hubs and along arcs (via the critical point method) and linked to time-dependent accident diffusion areas and population exposure inside a Conditional Value-at-Risk (CVaR) objective, constrained by a Gini-coefficient spatial risk equity bound.
+          </p>
+        </div>
+        <div class="project-card">
+          <h3>Fuzzy Temporal Uncertainty</h3>
+          <p>
+            Arc travel times are modeled as triangular fuzzy numbers and hub transshipment times as trapezoidal fuzzy numbers. Delivery-time credibility chance constraints are reformulated into crisp linear inequalities using inverse credibility distributions.
+          </p>
+        </div>
+        <div class="project-card">
+          <h3>DGS-NSGA-II Algorithm</h3>
+          <p>
+            To solve the resulting multi-objective optimization problem, DGS-NSGA-II combines multi-strategy depth-first search (DFS) candidate path-pool precalculation, Dirichlet-based population initialization, and grid-sparsity-guided directed immigration and archive pruning.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section" aria-labelledby="findings">
+      <h2 id="findings">Case Study &amp; Key Findings</h2>
+      <p>
+        We evaluate the framework on a 15-node, 5-hub road–rail logistics network in Southwest China for five green ammonia (NH<sub>3</sub>) transport tasks, and benchmark DGS-NSGA-II across six network scales up to 170 nodes and 120 tasks.
+      </p>
+      <div class="project-metrics">
+        <div class="project-metric">
+          <div class="metric-value">−32.74%</div>
+          <div class="metric-label">CVaR risk reduction (with −8.53% cost) in the safety-oriented scheme vs. fixed-consequence modeling.</div>
+        </div>
+        <div class="project-metric">
+          <div class="metric-value">+18.55%</div>
+          <div class="metric-label">Average Hypervolume improvement over SPEA2 (+18.32% over MOEA/D) across six problem scales.</div>
+        </div>
+        <div class="project-metric">
+          <div class="metric-value">−12.22%</div>
+          <div class="metric-label">Cost reduction at the Pareto knee scheme relative to minimum-risk routing (+14.73% risk).</div>
+        </div>
+      </div>
+      <ul class="project-bullets">
+        <li><strong>Response-aware vs. fixed consequences:</strong> Under safety-oriented routing, ignoring emergency response heterogeneity causes up to a 105.50% risk surge and 23.46% cost increase on individual tasks.</li>
+        <li><strong>Algorithmic ablation:</strong> DFS precalculation, Dirichlet initialization, and grid-sparsity guidance each contribute measurable gains in Hypervolume, IGD (−25.15% vs. SPEA2, −27.81% vs. MOEA/D), and Spacing (−35.87% vs. SPEA2, −32.56% vs. MOEA/D).</li>
+        <li><strong>Policy sensitivity:</strong> Tightening delivery-time credibility or spatial Gini equity bounds systematically reshapes the risk–cost frontier, offering transparent levers for balancing efficiency, safety, and regional risk equity.</li>
+      </ul>
+    </section>
+
+    <section class="project-section" id="bibtex" aria-labelledby="citation-heading">
+      <div class="bibtex-head">
+        <h2 id="citation-heading">Citation</h2>
+        <button type="button" class="bibtex-copy" id="copy-bibtex">Copy BibTeX</button>
+      </div>
+      <pre class="bibtex-block"><code id="bibtex-code">@article{jiang2026hazmat,
+  title   = {Multi-modal transportation route optimization for hazardous materials considering emergency response capability},
+  author  = {Jiang, Baihui and Dai, Cunjie and Li, Haijun and Huang, Yan},
+  journal = {Engineering Science and Technology, an International Journal},
+  volume  = {84},
+  pages   = {102533},
+  year    = {2026},
+  issn    = {2215-0986},
+  doi     = {10.1016/j.jestch.2026.102533}
+}</code></pre>
+    </section>
+
+    <footer class="site-footer project-footer">
+      <a href="../">← Back to Frances Jiang&rsquo;s research homepage</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('copy-bibtex');
+      var code = document.getElementById('bibtex-code');
+      if (!btn || !code) return;
+      btn.addEventListener('click', function () {
+        var text = code.textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            btn.textContent = 'Copied!';
+            setTimeout(function () { btn.textContent = 'Copy BibTeX'; }, 1800);
+          });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
